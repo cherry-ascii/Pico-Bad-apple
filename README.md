@@ -27,7 +27,9 @@ pipeline was built and run from an Android phone (Termux) with no PC.
 
 ## to play bad apple 
  upload the bad.uf2 and player.py into pico
-
+ ```python 
+  import player #run the player.py and display bad apple video
+```
 I2C runs at 3 MHz, past the 400 kHz spec. On my display 3 MHz worked and 4 MHz
 froze, so lower `freq` in `player.py` if yours glitches.
 
