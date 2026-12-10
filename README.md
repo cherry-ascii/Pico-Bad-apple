@@ -14,6 +14,7 @@ pipeline was built and run from an Android phone (Termux) with no PC.
   flash at `0x10150000`. No filesystem needed.
 - `player.py` reads the data straight from flash, replays the changes onto the
   OLED buffer, and caps playback at 15 FPS.
+  
 
 ## Wiring
 
@@ -23,6 +24,9 @@ pipeline was built and run from an Android phone (Termux) with no PC.
 | GND  | GND  |
 | SDA  | GP0  |
 | SCL  | GP1  |
+
+## to play bad apple 
+ upload the bad.uf2 and player.py into pico
 
 I2C runs at 3 MHz, past the 400 kHz spec. On my display 3 MHz worked and 4 MHz
 froze, so lower `freq` in `player.py` if yours glitches.
